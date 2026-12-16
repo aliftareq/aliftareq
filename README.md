@@ -58,7 +58,7 @@
 Frontend Skills  
 Core Technologies: JavaScript (ES6+), TypeScript, React.js, Next.js.  
 Styling & UI: Tailwind CSS, Bootstrap, Styled Components, CSS3, HTML5,Shadcn UI, Radix-UI  
-State Management: Redux Toolkit, Context API  
+State Management: Redux Toolkit, Context API , zustand. 
 
 <p align="center">
   <img src="https://camo.githubusercontent.com/9fbf96e338e1b738a527aaa102eaf685b11949271ae60d890a1aef2e14246946/68747470733a2f2f736b696c6c69636f6e732e6465762f69636f6e733f693d6a732c74732c72656163742c72656475782c6e6578746a732c68746d6c2c6373732c7461696c77696e642c626f6f747374726170" alt="Frontend Skills" />
