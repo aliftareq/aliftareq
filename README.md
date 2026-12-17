@@ -68,7 +68,7 @@ State Management: Redux Toolkit, Context API , zustand.
 Backend Skills  
 Runtime & Frameworks: Node.js, Express.js, RESTful APIs  
 Databases: MySQL, PostgreSQL, MongoDB  
-ORMs & Tools: Prisma, Mongoose, Database Design & Optimization  
+ORMs & Tools: Prisma, Mongoose, Drizzle, Database Design & Optimization  
 
 <p align="center">
   <img src="https://camo.githubusercontent.com/bb44bfac6f555a4999ab257944b8083d63ebebf06e12940487a0a9d56f2e3420/68747470733a2f2f736b696c6c69636f6e732e6465762f69636f6e733f693d6e6f64656a732c657870726573732c6d7973716c2c706f737467726573716c2c6d6f6e676f64622c707269736d61" alt="Backend Skills" />
